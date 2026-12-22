@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lichtung – Mehr Fokus. Weniger Lärm.</title>
+<meta name="description" content="Plane Fokuszeiten auf dem Mac oder in Chrome unter Windows. Kostenlos, ohne Konto und ohne Tracking.">
+<link rel="icon" href="leaf.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="wald.js"></script>
+<script defer src="app.js"></script>
+<link rel="alternate" hreflang="de" href="./"><link rel="alternate" hreflang="en" href="en.html">
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.1 12.6c0-2 1.1-3.6 2.8-4.6a5.8 5.8 0 0 0-4.6-2.5c-1.6-.2-3.2 1-4 1-.9 0-2.2-1-3.7-.9C4.7 5.6 2 8.2 2 12.3c0 2.4.9 5 2 7 1 1.6 2.1 3.6 3.8 3.6 1.5 0 2.1-1 4-1s2.4 1 4.1 1 2.7-1.7 3.7-3.3c.7-1 1.1-2.2 1.3-2.7a4.9 4.9 0 0 1-3.8-4.3ZM16 .5c-1.2.1-2.7.9-3.5 1.9a5 5 0 0 0-1.2 3.5c1.4.1 2.7-.6 3.6-1.7A5 5 0 0 0 16 .5Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+</svg>
+<main>
+<div class="landscape" id="start">
+<canvas aria-hidden="true"></canvas>
+<header class="wrap">
+<a class="logo" href="#start"><img src="leaf.svg" alt="">Lichtung</a>
+<nav id="links"><a href="#funktionen">Funktionen</a><a href="#datenschutz">Datenschutz</a><a href="#fragen">FAQ</a></nav>
+<div class="tools"><a class="lang" href="en.html" hreflang="en" lang="en" aria-label="English">EN</a><a class="pill small" href="#download"><svg><use href="#down"/></svg>Download</a>
+</div><button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menü"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 16h18"/></svg></button>
+</header>
+<section class="hero wrap" aria-label="Lichtung für Mac und Chrome">
+<div class="copy">
+<h1>Mehr Fokus.<br><em>Weniger Lärm.</em></h1>
+<p>Blende Ablenkungen aus. Sperre Apps und Websites auf dem Mac oder Websites in Chrome unter Windows.</p>
+<div class="choices"><a class="pill" href="#mac"><svg><use href="#apple"/></svg>Für Mac</a><a class="pill alt" href="#windows"><svg viewBox="0 0 24 24" fill="currentColor"><path fill="currentColor" d="M2 3h9v9H2zm11 0h9v9h-9zM2 14h9v9H2zm11 0h9v9h-9z"/></svg>Chrome für Windows</a></div>
+<div class="meta">Kostenlos · Ohne Konto · Ohne Tracking</div>
+</div>
+<div class="demo" aria-label="Interaktive Timer-Vorschau">
+<div class="bar"><i></i><i></i><i></i><b>Fokuszeit</b></div>
+<div class="clock">
+<svg viewBox="0 0 220 220"><circle cx="110" cy="110" r="104"/><circle id="progress" cx="110" cy="110" r="104" pathLength="100"/></svg>
+<img src="leaf.svg" alt=""><time role="timer">25:00</time><span id="state">Bereit zum Start</span>
+</div>
+<div class="presets"><button aria-pressed="true">25 Min.</button><button aria-pressed="false">45 Min.</button><button aria-pressed="false">60 Min.</button></div>
+<div class="actions"><button id="go" class="pill"><span aria-hidden="true">▶</span>Fokus starten</button><button hidden id="reset" aria-label="Timer zurücksetzen">↺</button></div>
+</div>
+</section>
+</div>
+<section class="wrap features" id="funktionen">
+<article><svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="4"/><path d="M3 11h26M8 8h.1M12 8h.1M16 15v8m-4-4h8"/></svg><h2>Gezielt blockieren</h2><p>Erstelle eigene Sperrlisten. Erlaube einzelne Unterseiten, die du zum Arbeiten brauchst.</p></article>
+<article><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="22" rx="4"/><path d="M10 3v6m12-6v6M4 13h24m-18 7 4 4 8-8"/></svg><h2>Fokuszeiten planen</h2><p>Lege Beginn und Ende minutengenau fest. Wiederhole deine Fokuszeiten an ausgewählten Wochentagen.</p></article>
+<article id="datenschutz"><svg viewBox="0 0 32 32"><path d="M16 2Q11 6 5 7v9q0 8 11 14 11-6 11-14V7Q21 6 16 2ZM11 16l4 4 6-7"/></svg><h2>Privat bleiben</h2><p>Deine Listen, Zeitpläne und Statistiken bleiben auf deinem Gerät. Lichtung funktioniert ohne Konto und ohne Tracking.</p></article>
+</section>
+<section class="wrap downloads" id="download"><h2>Lichtung herunterladen</h2><div class="cards">
+<article id="mac"><small>macOS 15+ · Apple Silicon</small><h3>Mac-App</h3>
+<p>Blockiere Apps und Websites. Die Erweiterungen für Safari und Chrome sind enthalten.</p>
+<a class="pill" href="https://github.com/Ducena-hub/Lichtung/releases/latest/download/Lichtung-arm64.zip"><svg><use href="#down"/></svg>Mac-App laden · ZIP</a>
+<p>Lade auch die <a href="https://github.com/Ducena-hub/Lichtung/releases/latest/download/Lichtung-arm64.json">signierte Versionsdatei</a>. Entpacke die ZIP-Datei und öffne Lichtung im Ordner „Paket“.</p>
+<p>Die Einrichtung benötigt Administratorrechte. Apple hat diese Version noch nicht notarisiert. macOS kann den Start verhindern.</p>
+<a href="https://github.com/Ducena-hub/Lichtung/releases/latest">Aktuelle Mac-Version ↗</a></article>
+<article id="windows"><small>Windows · Chrome 120+ · Beta 2</small><h3>Chrome-Erweiterung</h3>
+<p>Sperre Websites im aktuellen Chrome-Profil. Du brauchst keinen Mac. Andere Browser und Windows-Programme bleiben frei.</p>
+<a class="pill" href="https://github.com/Ducena-hub/Lichtung/releases/download/chrome-beta-2/Lichtung-Chrome-Beta-2.zip"><svg><use href="#down"/></svg>Chrome-Beta laden · ZIP</a>
+<p>Entpacke die ZIP-Datei vollständig und öffne „Anleitung.html“. Die bebilderte Anleitung führt dich durch die Installation im Entwicklermodus.</p>
+<p>Unter Windows noch nicht praktisch getestet. Nutze zum Ausprobieren ein separates Chrome-Profil.</p>
+<a href="https://github.com/Ducena-hub/Lichtung/releases/tag/chrome-beta-2">Hinweise zur Beta 2 ↗</a></article>
+</div></section>
+<section class="wrap faq" id="fragen">
+<h2>Häufige Fragen</h2>
+<div>
+<details><summary>Ist Lichtung wirklich kostenlos?</summary><p>Ja. Du kannst alle Funktionen ohne Abo und ohne Registrierung nutzen.</p></details>
+<details><summary>Was macht der Timer auf dieser Seite?</summary><p>Probiere eine Fokuszeit direkt im Browser aus. Der Timer läuft, solange die Seite geöffnet bleibt. Die Vorschau selbst blockiert nichts.</p></details>
+<details><summary>Welche Browser werden unterstützt?</summary><p>Windows-Nutzer können die Chrome-Beta direkt installieren. Auf dem Mac sind Safari und Chrome im Paket enthalten. Richte sie über die Anleitung in Lichtung ein und prüfe jedes Browserprofil im Systemcheck. Für Ausnahmen auf einzelnen Unterseiten brauchst du den passenden Browserschutz.</p></details>
+<details><summary>Welche Daten werden übertragen?</summary><p>Diese Seite lädt keine externen Schriften oder Analysedienste. Beim Seitenbesuch, Download und bei der Update-Suche erhält GitHub Verbindungsdaten wie deine IP-Adresse. Das gilt auch für Apple beim Aktualisieren des Erweiterungskatalogs. Bei der zusätzlichen IP-Sperre kann dein DNS-Anbieter angefragte Domains sehen.</p></details>
+<details><summary>Wie beende ich eine Sperre?</summary><p>Eine normale Fokuszeit kannst du in Lichtung vorzeitig beenden. Im strengen Modus auf dem Mac musst du bis zum Ende warten. Speichere vorher deine Arbeit. Die Internetsperre betrifft alle Benutzer des Macs.</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="logo" href="#start"><img src="leaf.svg" alt="">Lichtung</a><a href="https://github.com/Ducena-hub/Lichtung/releases">Versionen auf GitHub ↗</a></footer>
+</body></html>
