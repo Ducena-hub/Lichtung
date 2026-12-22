@@ -118,3 +118,6 @@ footer{flex-wrap:wrap;gap:20px}
 .fund dl div{padding:14px 0;border-bottom:1px solid #b9cbb9;line-height:1.5}
 .fund dd{margin:0;font-weight:650;flex-shrink:0}
 .fund p{font-size:17px}
+.fund progress{display:block;width:100%;height:14px;accent-color:#195d43;margin:12px 0}
+.fund small{line-height:1.55;color:#37594a}
+.fund .pill{max-width:100%;padding:0 18px;text-align:center}
